@@ -1,0 +1,2 @@
+# Beyond-district-averages-education-and-household-service-disparities-across-Malakand
+This repository contains data and analytical materials for a study of educational and household-service inequalities across nine districts and 38 tehsils of Malakand Division, Khyber Pakhtunkhwa, Pakistan. Using the 2023 Population and Housing Census and PSLM 2019–20 data, the study examines school exclusion, literacy, water, and sanitation
